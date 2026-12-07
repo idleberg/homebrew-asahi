@@ -1,9 +1,9 @@
 cask "rinse-m8" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.27.3"
-  sha256 arm:   "a88809350ac9bbf2c90e2276f6d67dd520af64d68e3e21768ce2c38c133e8f5c",
-         intel: "9e169741bafa5088b7b94d4a5751cd3697b426e3f662f91e1679168b1ce0122a"
+  version "0.28.0"
+  sha256 arm:   "dc511a90c9b407aa59f364ff1dac7551159458de5b3b221e0887216e2c5b00a0",
+         intel: "7c36cb6f7e2a358af5bc0ff81b44aa23db0d053810626504ecd5857dda37b8c1"
 
   url "https://github.com/idleberg/rinse-m8/releases/download/v#{version}/Rinse-M8_#{version}_#{arch}.dmg"
   name "Rinse M8"
