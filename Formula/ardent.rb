@@ -1,8 +1,8 @@
 class Ardent < Formula
   desc "Opinionated formatter for NSIS scripts"
   homepage "https://idleberg.github.io/ardent/"
-  url "https://github.com/idleberg/ardent/archive/refs/tags/v0.17.1.tar.gz"
-  sha256 "c2382e027f33198faa17aaf089eb9a27b343b72a9b7a633cb47e2de0bd99217f"
+  url "https://github.com/idleberg/ardent/archive/refs/tags/v0.18.0.tar.gz"
+  sha256 "bbbb037d5ca4b40102267752d087f7390a82b42f6ca275c67f97e6547eb438d6"
   license "MIT"
   head "https://github.com/idleberg/ardent.git", branch: "main"
 
