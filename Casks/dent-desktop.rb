@@ -1,6 +1,6 @@
 cask "dent-desktop" do
-  version "0.2.8"
-  sha256  "574180a043caf120f4bae1951d73a785193eadb1f1e9ab5562e1d115ebc6544b"
+  version "0.3.0"
+  sha256  "8c79495c74145b04c2daf3d7e39dd5aa7743f31b8ee5f40bba6cf2ff65610ded"
 
   url "https://github.com/idleberg/dent-desktop/releases/download/v#{version}/dent-#{version}-darwin.zip"
   name "Dent"
