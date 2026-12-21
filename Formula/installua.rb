@@ -1,8 +1,8 @@
 class Installua < Formula
   desc "Lua-shaped language that compiles to NSIS"
   homepage "https://github.com/idleberg/installua"
-  url "https://github.com/idleberg/installua/archive/refs/tags/v0.3.1.tar.gz"
-  sha256 "32fead365a38adf8c71dfb07ec10deeb84ad4e23d14be5cfcbf622937d15c264"
+  url "https://github.com/idleberg/installua/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "1f377999e70de167e66052ae76a851091118438d7c449f423e12b919b930cd8d"
   license "Apache-2.0"
   head "https://github.com/idleberg/installua.git", branch: "main"
 
