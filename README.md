@@ -41,6 +41,7 @@ $ brew install --cask <cask>
 
 ### Casks
 
+- [Band M8](https://github.com/idleberg/band-m8): Desktop back office for Bandcamp sellers
 - [Cleansi](https://github.com/idleberg/cleansi): Removes sharing IDs and other tracking parameters from URLs
 - [Dent Desktop](https://github.com/idleberg/dent-desktop): Desktop application for dent, the opinionated NSIS code formatter
 - [Diznfo](https://github.com/idleberg/quicklook-nfo): Modern, configurable viewer and Quicklook plugin for NFO/DIZ files
