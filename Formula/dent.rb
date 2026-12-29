@@ -1,8 +1,8 @@
 class Dent < Formula
   desc "Opinionated code formatter for NSIS scripts"
   homepage "https://github.com/idleberg/dent"
-  url "https://registry.npmjs.org/@nsis/dent-cli/-/dent-cli-0.10.6.tgz"
-  sha256 "a4aa3f1b027a415725432f7b0ac0795d8a30a32cccf3b23fadc8ebc5c0f82d7c"
+  url "https://registry.npmjs.org/@nsis/dent-cli/-/dent-cli-0.11.0.tgz"
+  sha256 "e141280f12d19b28538025830f36d7eff5b625c92d0a5444ef4057d682b5192b"
   license "MIT"
 
   livecheck do
