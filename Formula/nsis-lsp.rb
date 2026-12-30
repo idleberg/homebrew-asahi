@@ -1,8 +1,8 @@
 class NsisLsp < Formula
   desc "Opinionated language server for NSIS"
   homepage "https://github.com/idleberg/nsis-lsp"
-  url "https://github.com/idleberg/nsis-lsp/archive/refs/tags/v0.5.11.tar.gz"
-  sha256 "37fd460c43b5a15688ddfb3bd7927ce42bc4ba9c79c19606714216fafb5b4146"
+  url "https://github.com/idleberg/nsis-lsp/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "6725e706d94645d22622023721b7dacdcba43f21dfac1b90d93ffff299d91e3a"
   license any_of: ["Apache-2.0", "MIT"]
   head "https://github.com/idleberg/nsis-lsp.git", branch: "main"
 
