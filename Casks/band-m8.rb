@@ -1,9 +1,9 @@
 cask "band-m8" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.0"
-  sha256 arm:   "5662e1714cc29ee89bb861b81082b29812bc48469e5d87a9ee3a2a4fb4ce0c26",
-         intel: "7300cf50611364b2d3556e44d6dd9be59b55f0d3344e496f1252ecc8f201d0cb"
+  version "0.1.1"
+  sha256 arm:   "85ef19fd14782b65f26e618dead751ab0164b383604d521939f76852e8aea002",
+         intel: "f73b036466d2d61985685e3362c885f6639b349719cdf13a91fd83ebbfad1090"
 
   url "https://github.com/idleberg/band-m8/releases/download/v#{version}/Band-M8_#{version}_#{arch}.dmg"
   name "Band M8"
