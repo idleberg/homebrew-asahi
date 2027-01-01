@@ -1,9 +1,9 @@
 cask "last-m8" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.3.0"
-  sha256 arm:   "ad4560fa10f07f400f875053342f8cef583d6b3929e6a205406086aec027893f",
-         intel: "92ef50a9a25c3d87056dd0a158072bb5baaa67dce16b0cd6fe0ec512dfa096da"
+  version "0.3.1"
+  sha256 arm:   "617f53a774af814ca4b2bb80087c030762977cf931ab5f9770e04e392e0a7a5c",
+         intel: "bbfe302f29cdb5967958a26d2b6cd83c66e2b7e29190fb4b8293ae8613b3dbf5"
 
   url "https://github.com/idleberg/last-m8/releases/download/v#{version}/Last-M8-v#{version}-#{arch}.zip"
   name "Last M8"
